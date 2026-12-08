@@ -24,7 +24,7 @@ is in [docs/01-literature/instruction-test-methods.md](docs/01-literature/instru
 
 | Source | What this repository took from it |
 |---|---|
-| [ZIYUANLI-star/MutaKernel_v2](https://github.com/ZIYUANLI-star/MutaKernel_v2) (GitHub) | the 16 mutation operators and their one-to-one mapping to fault classes (`src/mutengine`); the 21 value stress policies (`src/stress/policy_bank.py`); the campaign flow: controlled mutation, original inputs as anchors, survivor screening, then witness / undecidable / equivalent |
+| [ZIYUANLI-star/MutaKernel_v2](https://github.com/ZIYUANLI-star/MutaKernel_v2) (GitHub) | its mutation operators and their fault classes (`src/mutengine/fault_classes.py`): 14 of the 16 are used here, with the same names and the same fault classes (the other two, `init_modify` and `reduction_reorder`, have no counterpart in these instructions); all 21 of its value stress policies (`src/stress/policy_bank.py`), with the same names; the campaign flow: controlled mutation, original inputs as anchors, survivor screening, then witness / undecidable / equivalent |
 | Ziyuan Li, Zihe Song, Shuxiao Xie, Mingfang Ji, Xiaofang Qi, Wei Yang, Tao Xie. *KernelMutate: Mutation-Guided Validation of Generated GPU Kernels*. [arXiv:2611.15441](https://arxiv.org/abs/2611.15441), 2026 | the paper behind the repository: operator families, fault classes, evaluation by mutation score |
 | Vladimir Herdt, Sören Tempel, Daniel Große, Rolf Drechsler. *Mutation-based Compliance Testing for RISC-V*. ASP-DAC 2021 ([IEEE Xplore](https://ieeexplore.ieee.org/document/9371520)) | injecting mutations into the reference simulator and judging every mutant against the reference implementation; its nine mutation classes as a template for defining operators on ISA structures |
 | Frank Riese, Vladimir Herdt, Daniel Große, Rolf Drechsler. *Metamorphic Testing for Processor Verification: A RISC-V Case Study at the Instruction Level*. VLSI-SoC 2021 ([IEEE Xplore](https://ieeexplore.ieee.org/document/9606997)) | the mutation score as the quality metric; the finding that a mutation is exposed by few inputs only, hence diverse inputs |
@@ -33,7 +33,8 @@ The parts of MutaKernel_v2 that have no counterpart here were not used: its CUDA
 source parsing, LLM repair, tolerance oracles and KernelBench benchmarks. The operators and
 value policies were re-implemented for the instruction semantics of the simulator
 (`mutants/apply_mutants.py`, `gen/p3_stress.py`); this repository contains no code from
-MutaKernel_v2.
+MutaKernel_v2. Three operator classes were added for things an instruction-set simulator has and a
+GPU kernel does not: sticky flags, datatype-tuple gating and report order.
 
 ## Layout
 
