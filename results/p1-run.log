@@ -1,0 +1,28 @@
+  250/5064      47s  non-PASS=0
+  500/5064      90s  non-PASS=0
+  750/5064     140s  non-PASS=0
+  1000/5064     199s  non-PASS=0
+  1250/5064     253s  non-PASS=0
+  1500/5064     303s  non-PASS=0
+  1750/5064     350s  non-PASS=0
+  2000/5064     396s  non-PASS=0
+  2250/5064     446s  non-PASS=21
+  2500/5064     496s  non-PASS=40
+  2750/5064     543s  non-PASS=59
+  3000/5064     590s  non-PASS=67
+  3250/5064     638s  non-PASS=78
+  3500/5064     687s  non-PASS=97
+  3750/5064     730s  non-PASS=227
+  4000/5064     774s  non-PASS=299
+  4250/5064     820s  non-PASS=408
+  4500/5064     871s  non-PASS=553
+  4750/5064     922s  non-PASS=601
+  5000/5064     967s  non-PASS=605
+  5064/5064     979s  non-PASS=619
+
+summary: PASS=4445 FAIL=617 UNRESOLVED=2 total=5064 wall=979s
+results: ~/ztt-ame-test/results/p1/results.jsonl
+  UNRESOLVED    mmov.m.a/i4  []
+  UNRESOLVED    mmov.m.a/u4  []
+  (PASS=4445 FAIL=617; classify FAILs with tools/p1_report.py)
+DONE rc=0

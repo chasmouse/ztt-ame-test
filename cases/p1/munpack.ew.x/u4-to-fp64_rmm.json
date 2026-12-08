@@ -1,0 +1,130 @@
+{
+ "instruction": "munpack.ew.x",
+ "fields": {
+  "md": 2,
+  "rs1": 10,
+  "ms2": 8
+ },
+ "types": {
+  "m2": "0x2d300140",
+  "m8": "0x00000004"
+ },
+ "tiles": {
+  "m2": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ],
+  "m3": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ],
+  "m8": [
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x8372ef10",
+   "0x981753d4",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9"
+  ]
+ },
+ "registers": {
+  "a0": 4
+ },
+ "expect": {
+  "m2": [
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x3ff00000",
+   "0x00000000",
+   "0x402e0000",
+   "0x00000000",
+   "0x402c0000",
+   "0x00000000",
+   "0x40000000",
+   "0x00000000",
+   "0x401c0000",
+   "0x00000000",
+   "0x40080000",
+   "0x00000000",
+   "0x40200000"
+  ],
+  "m3": [
+   "0x00000000",
+   "0x40100000",
+   "0x00000000",
+   "0x402a0000",
+   "0x00000000",
+   "0x40080000",
+   "0x00000000",
+   "0x40140000",
+   "0x00000000",
+   "0x401c0000",
+   "0x00000000",
+   "0x3ff00000",
+   "0x00000000",
+   "0x40200000",
+   "0x00000000",
+   "0x40220000"
+  ],
+  "m8": [
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x8372ef10",
+   "0x981753d4",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9"
+  ],
+  "amestatus": 0,
+  "amefflags": 0,
+  "amexsat": 0
+ }
+}

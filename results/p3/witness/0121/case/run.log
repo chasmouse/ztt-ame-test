@@ -1,0 +1,29 @@
+~/ztt-gem5-mut/build/RISCV/gem5.opt -d ~/ztt-ame-test/results/p3/witness/0121/case.6G05bi/m5out --debug-flags=Exec --debug-file=exec.log ~/ztt-gem5-mut/example/ame_config.py --cpu minor --mem-size 128MiB --cmd ~/ztt-ame-test/results/p3/witness/0121/case.6G05bi/probe.elf 
+Global frequency set at 1000000000000 ticks per second
+warn: No dot file generated. Please install pydot to generate the dot file and pdf.
+src/mem/dram_interface.cc:691: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (128 Mbytes)
+src/arch/generic/semihosting.cc:130: info: Semihosting: Shifting elapsed ticks by 8 bits.
+warn: RISC-V profile RVA23S64 has mandatory extensions not implemented/reportable by this gem5 configuration: H, Za64rs, Zawrs, Zcmop, Ziccamoa, Ziccif, Zicclsm, Ziccrse, Zihintntl, Zimop, Zkt, Zvbb, Zvkt, Sha, Shgatpa, Shtvala, Shvsatpa, Shvstvala, Ss1p13, Ssccptr, Sscofpmf, Ssnpm, Ssstateen, Sstc, Supm, Svade, Svinval, Svpbmt
+src/arch/riscv/isa.cc:347: info: RISC-V vector extension enabled, VLEN = 256 bits, ELEN = 64 bits
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/dev/serial/terminal.cc:174: warn: Sockets disabled, not accepting terminal connections
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.1.1-dev
+gem5 compiled Dec  8 2026 02:22:13
+gem5 started Dec  8 2026 02:43:49
+gem5 executing on 890792cdf912, pid 535253
+command line: ~/ztt-gem5-mut/build/RISCV/gem5.opt -d ~/ztt-ame-test/results/p3/witness/0121/case.6G05bi/m5out --debug-flags=Exec --debug-file=exec.log ~/ztt-gem5-mut/example/ame_config.py --cpu minor --mem-size 128MiB --cmd ~/ztt-ame-test/results/p3/witness/0121/case.6G05bi/probe.elf
+
+info: Standard input is not a terminal, disabling listeners.
+N=4 UDS=32 owner=0 MS=1
+src/dev/isa_fake.cc:59: warn: Device system.membus.badaddr_responder accessed by read to address 0 size=8. Access message: warn
+ACTUAL amestatus 0x0
+ACTUAL amefflags 0x5
+ACTUAL amexsat 0x0
+ACTUAL m13 0x7c007c00 0x7c007c00 0x7c007c00 0x7c007c00 0x7c007c00 0x7c007c00 0x7c007c00 0x6c027c00 0x7c006c03 0x00007c00 0xfc003c00 0xfc00fc00 0xfc00fc00 0xfc00fc00 0xfc00fc00 0xfc00fc00
+FAIL m13[8] expected=0x7c006c02 actual=0x7c006c03
+gem5 exit: semi:ADP_Stopped_ApplicationExit at tick 278505000

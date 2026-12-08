@@ -1,0 +1,7 @@
+{"id": "mfrintm.ew/BUG-001-mfrintm-fp16-1.5", "path": "cases/bugs/BUG-001-mfrintm-fp16-1.5.json", "bug": "BUG-001", "title": "mfrintm.ew FP16 -> FP16, all elements 1.5 (floor)"}
+{"id": "mfrintn.ew/BUG-001-mfrintn-fp16-1.5", "path": "cases/bugs/BUG-001-mfrintn-fp16-1.5.json", "bug": "BUG-001", "title": "mfrintn.ew FP16 -> FP16, all elements 1.5 (nearest)"}
+{"id": "mfrintp.ew/BUG-001-mfrintp-fp16-1.5", "path": "cases/bugs/BUG-001-mfrintp-fp16-1.5.json", "bug": "BUG-001", "title": "mfrintp.ew FP16 -> FP16, all elements 1.5 (ceil)"}
+{"id": "mfrintz.ew/BUG-001-mfrintz-fp16-1.5", "path": "cases/bugs/BUG-001-mfrintz-fp16-1.5.json", "bug": "BUG-001", "title": "mfrintz.ew FP16 -> FP16, all elements 1.5 (trunc)"}
+{"id": "mconv.ew/BUG-002-mconv-i128-fp32-rtz", "path": "cases/bugs/BUG-002-mconv-i128-fp32-rtz.json", "bug": "BUG-002", "title": "mconv.ew Int128 2^127-1 -> FP32 (RTZ)"}
+{"id": "mconv.ew/BUG-002-mconv-i128-fp32-rne", "path": "cases/bugs/BUG-002-mconv-i128-fp32-rne.json", "bug": "BUG-002", "title": "mconv.ew Int128 2^127-1 -> FP32 (RNE)"}
+{"id": "mconv.ew/BUG-002-mconv-i128-fp32-double-rounding", "path": "cases/bugs/BUG-002-mconv-i128-fp32-double-rounding.json", "bug": "BUG-002", "title": "mconv.ew Int128 2^100+2^76+2^35 -> FP32 (RNE): double rounding"}

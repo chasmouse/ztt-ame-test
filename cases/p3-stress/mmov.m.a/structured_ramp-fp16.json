@@ -1,0 +1,80 @@
+{
+ "instruction": "mmov.m.a",
+ "fields": {
+  "md": 8,
+  "acc": 0
+ },
+ "types": {
+  "acc0": "0x14300110",
+  "m1": "0x14300110",
+  "m8": "0x14300110"
+ },
+ "tiles": {
+  "m1": [
+   "0x2c000000",
+   "0x32003000",
+   "0x35003400",
+   "0x37003600",
+   "0x38803800",
+   "0x39803900",
+   "0x3a803a00",
+   "0x3b803b00",
+   "0x3c403c00",
+   "0x3cc03c80",
+   "0x3d403d00",
+   "0x3dc03d80",
+   "0x3e403e00",
+   "0x3ec03e80",
+   "0x3f403f00",
+   "0x3fc03f80"
+  ],
+  "m8": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ]
+ },
+ "before": [
+  [
+   "mmov.a.m",
+   {
+    "acc": 0,
+    "ms": 1
+   }
+  ]
+ ],
+ "expect": {
+  "m8": [
+   "0x2c000000",
+   "0x32003000",
+   "0x35003400",
+   "0x37003600",
+   "0x38803800",
+   "0x39803900",
+   "0x3a803a00",
+   "0x3b803b00",
+   "0x3c403c00",
+   "0x3cc03c80",
+   "0x3d403d00",
+   "0x3dc03d80",
+   "0x3e403e00",
+   "0x3ec03e80",
+   "0x3f403f00",
+   "0x3fc03f80"
+  ],
+  "amestatus": 0
+ }
+}

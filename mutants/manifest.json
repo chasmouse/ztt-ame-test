@@ -1,0 +1,1730 @@
+{
+ "selector": "ZTT_MUTANT=<id> (unset: unmodified behaviour)",
+ "root": "~/ztt-gem5-mut",
+ "files": [
+  "src/arch/riscv/isa/decoder.isa",
+  "src/arch/riscv/isa/formats/ztt_arith.isa",
+  "src/arch/riscv/isa/formats/ztt_conf.isa",
+  "src/arch/riscv/isa/formats/ztt_mv.isa"
+ ],
+ "mutants": [
+  {
+   "id": 101,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->float (SoftFloat): no conversion, raw bits copied",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 102,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "int->int: no conversion, raw bits copied",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 103,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST / F-ARITH",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->int: never rounds (always truncates)",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 104,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST / F-ARITH",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->int: rounds away from zero on every inexact value",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 107,
+   "operator": "zt_flags",
+   "fault_class": "F-FLAG",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->int of NaN or +-Inf: NV not raised",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 109,
+   "operator": "zt_flags",
+   "fault_class": "F-FLAG",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->int out of range: NV not raised",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 116,
+   "operator": "zt_flags",
+   "fault_class": "F-FLAG",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->float (host long double path): signalling NaN does not raise NV",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 108,
+   "operator": "const_perturb",
+   "fault_class": "F-CONST",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->int of +-Inf yields 0 instead of the overflow value",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 110,
+   "operator": "zt_flags",
+   "fault_class": "F-FLAG",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->int inexact: NX not raised",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 111,
+   "operator": "relop_replace",
+   "fault_class": "F-RELOP / F-EPS",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->int RNU: positive ties stay (>= becomes >)",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 112,
+   "operator": "relop_replace",
+   "fault_class": "F-RELOP / F-EPS",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->int RNU: negative ties toward zero (> becomes >=)",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 118,
+   "operator": "epsilon_modify",
+   "fault_class": "F-RELOP / F-EPS",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->int RNU: tie threshold of positive values moved one unit down (remainder == half - 1 rounds up)",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 113,
+   "operator": "const_perturb",
+   "fault_class": "F-CONST",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->int RNE: ties to odd instead of even",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 114,
+   "operator": "relop_replace",
+   "fault_class": "F-RELOP",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->int RDN: truncates toward zero",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 115,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "float->int ROD: truncates instead of round-to-odd",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 105,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "saturating integer destination: saturation ignored (result wraps)",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 106,
+   "operator": "zt_flags",
+   "fault_class": "F-FLAG",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "saturating integer destination: value clamped but amexsat.SAT not raised",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 126,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew",
+    "mmov.m.m"
+   ],
+   "what": "SoftFloat conversion always rounds to nearest even (destination rounding ignored)",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 130,
+   "operator": "zt_flags",
+   "fault_class": "F-FLAG",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "spurious NX on every SoftFloat conversion (the BUG-001 pattern)",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 128,
+   "operator": "stab_remove",
+   "fault_class": "F-STAB",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "NaN not canonicalised: payload propagated",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 129,
+   "operator": "zt_flags",
+   "fault_class": "F-FLAG",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "signalling NaN: NV not raised",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 127,
+   "operator": "acc_downgrade",
+   "fault_class": "F-PREC-ACC",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "FP64->FP16 double rounding through FP32 (the BUG-002 mechanism)",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 124,
+   "operator": "relop_replace",
+   "fault_class": "F-RELOP / F-EPS",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "zttRoundIncrement RMM: ties to even",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 119,
+   "operator": "epsilon_modify",
+   "fault_class": "F-RELOP / F-EPS",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "zttRoundIncrement RMM: tie threshold moved 2^-40 ulp down",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 121,
+   "operator": "relop_replace",
+   "fault_class": "F-RELOP",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "zttRoundIncrement RNE: ties away from zero",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 123,
+   "operator": "relop_replace",
+   "fault_class": "F-RELOP",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "zttRoundIncrement RTZ rounds up",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 122,
+   "operator": "arith_replace",
+   "fault_class": "F-ARITH",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "zttRoundIncrement RDN behaves as RUP",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 125,
+   "operator": "const_perturb",
+   "fault_class": "F-CONST",
+   "scope": [
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "zttRoundIncrement RNO rounds up on every inexact value",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 131,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew",
+    "mmove8.m.x",
+    "mmove16.m.x",
+    "mmove32.m.x",
+    "mmove64.m.x",
+    "mmove8.x.m",
+    "mmove16.x.m",
+    "mmove32.x.m",
+    "mmove64.x.m"
+   ],
+   "what": "float descriptor: rounding mode ignored (RNE)",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 132,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew",
+    "mmove8.m.x",
+    "mmove16.m.x",
+    "mmove32.m.x",
+    "mmove64.m.x",
+    "mmove8.x.m",
+    "mmove16.x.m",
+    "mmove32.x.m",
+    "mmove64.x.m"
+   ],
+   "what": "integer descriptor: rounding mode ignored (RNU)",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 133,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew",
+    "mmove8.m.x",
+    "mmove16.m.x",
+    "mmove32.m.x",
+    "mmove64.m.x",
+    "mmove8.x.m",
+    "mmove16.x.m",
+    "mmove32.x.m",
+    "mmove64.x.m"
+   ],
+   "what": "integer descriptor: saturation bit ignored",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 134,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew",
+    "mmove8.m.x",
+    "mmove16.m.x",
+    "mmove32.m.x",
+    "mmove64.m.x",
+    "mmove8.x.m",
+    "mmove16.x.m",
+    "mmove32.x.m",
+    "mmove64.x.m"
+   ],
+   "what": "integer descriptor: signedness flipped",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 135,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew",
+    "mmove8.m.x",
+    "mmove16.m.x",
+    "mmove32.m.x",
+    "mmove64.m.x",
+    "mmove8.x.m",
+    "mmove16.x.m",
+    "mmove32.x.m",
+    "mmove64.x.m"
+   ],
+   "what": "float descriptor: reserved bits accepted",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 136,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew",
+    "mmove8.m.x",
+    "mmove16.m.x",
+    "mmove32.m.x",
+    "mmove64.m.x",
+    "mmove8.x.m",
+    "mmove16.x.m",
+    "mmove32.x.m",
+    "mmove64.x.m"
+   ],
+   "what": "float descriptor: reserved rounding codes accepted",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 137,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew",
+    "mmove8.m.x",
+    "mmove16.m.x",
+    "mmove32.m.x",
+    "mmove64.m.x",
+    "mmove8.x.m",
+    "mmove16.x.m",
+    "mmove32.x.m",
+    "mmove64.x.m"
+   ],
+   "what": "integer descriptor: reserved bits accepted",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 141,
+   "operator": "scale_modify",
+   "fault_class": "F-SCALE",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "packed operand counted as half the squares (only the first half converted/moved)",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 146,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "physical M-register size computed as len * UDS instead of len * len * UDS (elements of a wide or packed operand looked up in the wrong register)",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 142,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "wide datatype: register group size off by one (neighbour register written)",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 144,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "wide operand: only the first register of each group used",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 143,
+   "operator": "mask_boundary",
+   "fault_class": "F-BOUND",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "register group alignment check removed",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 145,
+   "operator": "mask_boundary",
+   "fault_class": "F-BOUND",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "register span bound off by one (operand ending at the last register rejected)",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 151,
+   "operator": "sync_remove",
+   "fault_class": "F-ORDER",
+   "scope": [
+    "mmov.m.a",
+    "mmov.a.m",
+    "mmov.m.m",
+    "mconv.ew",
+    "mpack.ew.x",
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x",
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew",
+    "mmove8.m.x",
+    "mmove16.m.x",
+    "mmove32.m.x",
+    "mmove64.m.x",
+    "mmove8.x.m",
+    "mmove16.x.m",
+    "mmove32.x.m",
+    "mmove64.x.m"
+   ],
+   "what": "amestatus.UN never reported (unsupported tuple silently accepted)",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 152,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH / F-IDX",
+   "scope": [
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "commit writes the base register only",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 153,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH / F-IDX",
+   "scope": [
+    "munpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "commit writes registers shifted down by one",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 161,
+   "operator": "layout_assume",
+   "fault_class": "F-LAYOUT",
+   "scope": [
+    "mcolbcast.ew.x",
+    "mconv.ew",
+    "mmov.a.m",
+    "mmov.m.a",
+    "mrowbcast.ew.x",
+    "munpack.ew.x"
+   ],
+   "what": "M-operand element read: bit order reversed / write: bit order reversed",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 165,
+   "operator": "layout_assume",
+   "fault_class": "F-LAYOUT",
+   "scope": [
+    "mcolbcast.ew.x",
+    "mconv.ew",
+    "mmov.a.m",
+    "mmov.m.a",
+    "mrowbcast.ew.x",
+    "munpack.ew.x"
+   ],
+   "what": "M-operand element read: halves of a wide element swapped / write: halves of a wide element swapped",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 164,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mpack.ew.x",
+    "munpack.ew.x"
+   ],
+   "what": "packed slot addressed as slot ^ 1 (read side) / packed slot addressed as slot ^ 1 (write side)",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 162,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mpack.ew.x",
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "M-operand square extracted transposed",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 163,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "result square inserted transposed",
+   "file": "src/arch/riscv/isa/formats/ztt_conf.isa"
+  },
+  {
+   "id": 410,
+   "operator": "const_perturb",
+   "fault_class": "F-CONST / F-BOUND / F-LAUNCH",
+   "scope": [
+    "mpack.ew.x"
+   ],
+   "what": "slot index off by one",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 411,
+   "operator": "mask_boundary",
+   "fault_class": "F-CONST / F-BOUND / F-LAUNCH",
+   "scope": [
+    "mpack.ew.x"
+   ],
+   "what": "slot index not masked (out-of-range slot: write silently dropped)",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 412,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-CONST / F-BOUND / F-LAUNCH",
+   "scope": [
+    "mpack.ew.x"
+   ],
+   "what": "whole destination register cleared before the slot is written",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 413,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST",
+   "scope": [
+    "mpack.ew.x"
+   ],
+   "what": "no conversion (raw element bits copied into the slot)",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 414,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "mpack.ew.x"
+   ],
+   "what": "non-packed destination datatype accepted",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 415,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "mpack.ew.x"
+   ],
+   "what": "packed source datatype accepted",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 416,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE / F-ORDER",
+   "scope": [
+    "mpack.ew.x"
+   ],
+   "what": "float<->int packing accepted",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 417,
+   "operator": "zt_report_order",
+   "fault_class": "F-TUPLE / F-ORDER",
+   "scope": [
+    "mpack.ew.x"
+   ],
+   "what": "unsupported tuple raises Illegal Instruction instead of setting UN",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 420,
+   "operator": "const_perturb",
+   "fault_class": "F-CONST / F-BOUND",
+   "scope": [
+    "munpack.ew.x"
+   ],
+   "what": "slot index off by one",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 421,
+   "operator": "mask_boundary",
+   "fault_class": "F-CONST / F-BOUND",
+   "scope": [
+    "munpack.ew.x"
+   ],
+   "what": "slot index not masked (out-of-range slot: reads zeros)",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 422,
+   "operator": "cast_remove",
+   "fault_class": "F-CAST",
+   "scope": [
+    "munpack.ew.x"
+   ],
+   "what": "no conversion (raw element bits copied)",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 423,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "munpack.ew.x"
+   ],
+   "what": "non-packed source datatype accepted",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 424,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "munpack.ew.x"
+   ],
+   "what": "packed destination datatype accepted",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 425,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE / F-ORDER",
+   "scope": [
+    "munpack.ew.x"
+   ],
+   "what": "float<->int unpacking accepted",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 426,
+   "operator": "zt_report_order",
+   "fault_class": "F-TUPLE / F-ORDER",
+   "scope": [
+    "munpack.ew.x"
+   ],
+   "what": "unsupported tuple raises Illegal Instruction instead of setting UN",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 460,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mconv.ew"
+   ],
+   "what": "source read from the destination register instead of ms1",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 461,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mconv.ew"
+   ],
+   "what": "only the first square of each register converted",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 462,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mconv.ew"
+   ],
+   "what": "source element index transposed within its 4x4 square",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 463,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mconv.ew"
+   ],
+   "what": "destination element index transposed within its 4x4 square",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 464,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mconv.ew"
+   ],
+   "what": "only the base destination register written",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 433,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "mmov.m.a"
+   ],
+   "what": "datatype mismatch accepted",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 434,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "mmov.m.a"
+   ],
+   "what": "pack_factor > 4 accumulators no longer unsupported",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 432,
+   "operator": "relop_replace",
+   "fault_class": "F-RELOP",
+   "scope": [
+    "mmov.m.a"
+   ],
+   "what": "accumulator span check off by one (exact fit rejected)",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 431,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmov.m.a"
+   ],
+   "what": "only the first accumulator moved",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 430,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mmov.m.a"
+   ],
+   "what": "accumulators packed in reverse order",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 437,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "mmov.a.m"
+   ],
+   "what": "datatype mismatch accepted",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 438,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "mmov.a.m"
+   ],
+   "what": "pack_factor > 4 accumulators no longer unsupported",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 436,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmov.a.m"
+   ],
+   "what": "only the first square moved",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 439,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mmov.a.m"
+   ],
+   "what": "squares written to the accumulators in reverse order",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 440,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "mmov.m.m"
+   ],
+   "what": "datatype mismatch accepted",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 441,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmov.m.m"
+   ],
+   "what": "only the base register copied",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 442,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mmov.m.m"
+   ],
+   "what": "every extra destination register copies the base register",
+   "file": "src/arch/riscv/isa/decoder.isa"
+  },
+  {
+   "id": 484,
+   "operator": "arith_replace",
+   "fault_class": "F-ARITH",
+   "scope": [
+    "mfrintn.ew"
+   ],
+   "what": "mfrintn rounds toward -infinity instead of to nearest",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 481,
+   "operator": "arith_replace",
+   "fault_class": "F-ARITH",
+   "scope": [
+    "mfrintm.ew"
+   ],
+   "what": "mfrintm rounds up instead of down",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 482,
+   "operator": "arith_replace",
+   "fault_class": "F-ARITH",
+   "scope": [
+    "mfrintp.ew"
+   ],
+   "what": "mfrintp rounds down instead of up",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 483,
+   "operator": "arith_replace",
+   "fault_class": "F-ARITH",
+   "scope": [
+    "mfrintz.ew"
+   ],
+   "what": "mfrintz rounds to nearest instead of toward zero",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 485,
+   "operator": "stab_remove",
+   "fault_class": "F-STAB",
+   "scope": [
+    "mfrintm.ew",
+    "mfrintn.ew",
+    "mfrintp.ew",
+    "mfrintz.ew"
+   ],
+   "what": "no rounding to integral (input passed through)",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 486,
+   "operator": "arith_replace",
+   "fault_class": "F-ARITH",
+   "scope": [
+    "mfrintm.ew"
+   ],
+   "what": "host long double path: floor replaced by ceil",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 487,
+   "operator": "arith_replace",
+   "fault_class": "F-ARITH",
+   "scope": [
+    "mfrintn.ew"
+   ],
+   "what": "host long double path: nearbyint replaced by floor",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 488,
+   "operator": "arith_replace",
+   "fault_class": "F-ARITH",
+   "scope": [
+    "mfrintp.ew"
+   ],
+   "what": "host long double path: ceil replaced by floor",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 489,
+   "operator": "arith_replace",
+   "fault_class": "F-ARITH",
+   "scope": [
+    "mfrintz.ew"
+   ],
+   "what": "host long double path: trunc replaced by floor",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 500,
+   "operator": "index_replace",
+   "fault_class": "F-IDX / F-BCAST",
+   "scope": [
+    "mcolbcast.ew.x"
+   ],
+   "what": "column index off by one",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 501,
+   "operator": "broadcast_unsafe",
+   "fault_class": "F-IDX / F-BCAST",
+   "scope": [
+    "mcolbcast.ew.x"
+   ],
+   "what": "plain copy instead of a column broadcast",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 502,
+   "operator": "index_replace",
+   "fault_class": "F-IDX / F-BCAST",
+   "scope": [
+    "mrowbcast.ew.x"
+   ],
+   "what": "row index off by one",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 503,
+   "operator": "broadcast_unsafe",
+   "fault_class": "F-IDX / F-BCAST",
+   "scope": [
+    "mrowbcast.ew.x"
+   ],
+   "what": "plain copy instead of a row broadcast",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 504,
+   "operator": "relop_replace",
+   "fault_class": "F-RELOP",
+   "scope": [
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "index == N accepted instead of raising Illegal Instruction",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 505,
+   "operator": "mask_boundary",
+   "fault_class": "F-BOUND",
+   "scope": [
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "index reduced to its low two bits (out-of-range index never detected)",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 506,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "packed datatypes accepted",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 507,
+   "operator": "zt_tuple",
+   "fault_class": "F-TUPLE",
+   "scope": [
+    "mcolbcast.ew.x",
+    "mrowbcast.ew.x"
+   ],
+   "what": "descriptor mismatch accepted",
+   "file": "src/arch/riscv/isa/formats/ztt_arith.isa"
+  },
+  {
+   "id": 520,
+   "operator": "mask_boundary",
+   "fault_class": "F-BOUND",
+   "scope": [
+    "mmove8.m.x"
+   ],
+   "what": "mmove8: position modulus off by one (last element unreachable)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 521,
+   "operator": "mask_boundary",
+   "fault_class": "F-BOUND",
+   "scope": [
+    "mmove16.m.x"
+   ],
+   "what": "mmove16: position modulus off by one (last element unreachable)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 522,
+   "operator": "mask_boundary",
+   "fault_class": "F-BOUND",
+   "scope": [
+    "mmove32.m.x"
+   ],
+   "what": "mmove32: position modulus off by one (last element unreachable)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 523,
+   "operator": "mask_boundary",
+   "fault_class": "F-BOUND",
+   "scope": [
+    "mmove64.m.x"
+   ],
+   "what": "mmove64: position modulus off by one (last element unreachable)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 524,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mmove8.m.x"
+   ],
+   "what": "mmove8: element index swapped with its neighbour (column bit 0 flipped)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 525,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mmove16.m.x"
+   ],
+   "what": "mmove16: element index swapped with its neighbour (column bit 0 flipped)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 526,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mmove32.m.x"
+   ],
+   "what": "mmove32: element index swapped with its neighbour (column bit 0 flipped)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 527,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mmove64.m.x"
+   ],
+   "what": "mmove64: element index swapped with its neighbour (column bit 0 flipped)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 528,
+   "operator": "layout_assume",
+   "fault_class": "F-LAYOUT",
+   "scope": [
+    "mmove8.m.x"
+   ],
+   "what": "mmove8: bit order of the moved element reversed",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 529,
+   "operator": "layout_assume",
+   "fault_class": "F-LAYOUT",
+   "scope": [
+    "mmove16.m.x"
+   ],
+   "what": "mmove16: bit order of the moved element reversed",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 530,
+   "operator": "layout_assume",
+   "fault_class": "F-LAYOUT",
+   "scope": [
+    "mmove32.m.x"
+   ],
+   "what": "mmove32: bit order of the moved element reversed",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 531,
+   "operator": "layout_assume",
+   "fault_class": "F-LAYOUT",
+   "scope": [
+    "mmove64.m.x"
+   ],
+   "what": "mmove64: bit order of the moved element reversed",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 532,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmove8.m.x"
+   ],
+   "what": "mmove8: only the lower half of the element bits moved",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 533,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmove16.m.x"
+   ],
+   "what": "mmove16: only the lower half of the element bits moved",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 534,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmove32.m.x"
+   ],
+   "what": "mmove32: only the lower half of the element bits moved",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 535,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmove64.m.x"
+   ],
+   "what": "mmove64: only the lower half of the element bits moved",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 540,
+   "operator": "mask_boundary",
+   "fault_class": "F-BOUND",
+   "scope": [
+    "mmove8.x.m"
+   ],
+   "what": "mmove8: position modulus off by one (last element unreachable)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 541,
+   "operator": "mask_boundary",
+   "fault_class": "F-BOUND",
+   "scope": [
+    "mmove16.x.m"
+   ],
+   "what": "mmove16: position modulus off by one (last element unreachable)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 542,
+   "operator": "mask_boundary",
+   "fault_class": "F-BOUND",
+   "scope": [
+    "mmove32.x.m"
+   ],
+   "what": "mmove32: position modulus off by one (last element unreachable)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 543,
+   "operator": "mask_boundary",
+   "fault_class": "F-BOUND",
+   "scope": [
+    "mmove64.x.m"
+   ],
+   "what": "mmove64: position modulus off by one (last element unreachable)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 544,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mmove8.x.m"
+   ],
+   "what": "mmove8: element index swapped with its neighbour (column bit 0 flipped)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 545,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mmove16.x.m"
+   ],
+   "what": "mmove16: element index swapped with its neighbour (column bit 0 flipped)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 546,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mmove32.x.m"
+   ],
+   "what": "mmove32: element index swapped with its neighbour (column bit 0 flipped)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 547,
+   "operator": "index_replace",
+   "fault_class": "F-IDX",
+   "scope": [
+    "mmove64.x.m"
+   ],
+   "what": "mmove64: element index swapped with its neighbour (column bit 0 flipped)",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 548,
+   "operator": "layout_assume",
+   "fault_class": "F-LAYOUT",
+   "scope": [
+    "mmove8.x.m"
+   ],
+   "what": "mmove8: bit order of the read element reversed",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 549,
+   "operator": "layout_assume",
+   "fault_class": "F-LAYOUT",
+   "scope": [
+    "mmove16.x.m"
+   ],
+   "what": "mmove16: bit order of the read element reversed",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 550,
+   "operator": "layout_assume",
+   "fault_class": "F-LAYOUT",
+   "scope": [
+    "mmove32.x.m"
+   ],
+   "what": "mmove32: bit order of the read element reversed",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 551,
+   "operator": "layout_assume",
+   "fault_class": "F-LAYOUT",
+   "scope": [
+    "mmove64.x.m"
+   ],
+   "what": "mmove64: bit order of the read element reversed",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 552,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmove8.x.m"
+   ],
+   "what": "mmove8: only the lower half of the element bits read",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 553,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmove16.x.m"
+   ],
+   "what": "mmove16: only the lower half of the element bits read",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 554,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmove32.x.m"
+   ],
+   "what": "mmove32: only the lower half of the element bits read",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 555,
+   "operator": "launch_config_mutate",
+   "fault_class": "F-LAUNCH",
+   "scope": [
+    "mmove64.x.m"
+   ],
+   "what": "mmove64: only the lower half of the element bits read",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 556,
+   "operator": "arith_replace",
+   "fault_class": "F-ARITH",
+   "scope": [
+    "mmove8.x.m"
+   ],
+   "what": "mmove8: value sign-extended from the element width instead of zero-extended",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 557,
+   "operator": "arith_replace",
+   "fault_class": "F-ARITH",
+   "scope": [
+    "mmove16.x.m"
+   ],
+   "what": "mmove16: value sign-extended from the element width instead of zero-extended",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  },
+  {
+   "id": 558,
+   "operator": "arith_replace",
+   "fault_class": "F-ARITH",
+   "scope": [
+    "mmove32.x.m"
+   ],
+   "what": "mmove32: value sign-extended from the element width instead of zero-extended",
+   "file": "src/arch/riscv/isa/formats/ztt_mv.isa"
+  }
+ ]
+}

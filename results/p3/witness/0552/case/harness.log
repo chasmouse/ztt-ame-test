@@ -1,0 +1,35 @@
+Artifacts: ~/ztt-ame-test/results/p3/witness/0552/case.KJgkvT
+riscv64-unknown-elf-gcc -mabi=lp64d -O2 -g -Wall -Wextra -Werror -ffreestanding -fno-builtin -mcmodel=medany -fno-unwind-tables -fno-asynchronous-unwind-tables -ffunction-sections -fdata-sections -DCASE_CUSTOM -I~/ztt-gem5-mut/example/common/include -I~/AME_Dialect_测试指南/isa -march=rv64gc -fno-tree-vectorize ~/ztt-gem5-mut/example/common/crt0.S ~/ztt-gem5-mut/example/common/runtime.c ~/AME_Dialect_测试指南/isa/main.c ~/AME_Dialect_测试指南/isa/trap.S ~/ztt-ame-test/results/p3/witness/0552/case.KJgkvT/case.S ~/ztt-ame-test/results/p3/witness/0552/case.KJgkvT/case.c -nostdlib -static -Wl\,-T\,~/ztt-gem5-mut/example/common/link.ld -Wl\,--gc-sections -Wl\,--build-id=none -o ~/ztt-ame-test/results/p3/witness/0552/case.KJgkvT/probe.elf 
+riscv64-unknown-elf-gcc (13.2.0-11ubuntu1+12) 13.2.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: ~/ztt-ame-test/results/p3/witness/0552/case.KJgkvT/probe.elf has a LOAD segment with RWX permissions
+~/ztt-gem5-mut/build/RISCV/gem5.opt -d ~/ztt-ame-test/results/p3/witness/0552/case.KJgkvT/m5out --debug-flags=Exec --debug-file=exec.log ~/ztt-gem5-mut/example/ame_config.py --cpu minor --mem-size 128MiB --cmd ~/ztt-ame-test/results/p3/witness/0552/case.KJgkvT/probe.elf 
+Global frequency set at 1000000000000 ticks per second
+warn: No dot file generated. Please install pydot to generate the dot file and pdf.
+src/mem/dram_interface.cc:691: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (128 Mbytes)
+src/arch/generic/semihosting.cc:130: info: Semihosting: Shifting elapsed ticks by 8 bits.
+warn: RISC-V profile RVA23S64 has mandatory extensions not implemented/reportable by this gem5 configuration: H, Za64rs, Zawrs, Zcmop, Ziccamoa, Ziccif, Zicclsm, Ziccrse, Zihintntl, Zimop, Zkt, Zvbb, Zvkt, Sha, Shgatpa, Shtvala, Shvsatpa, Shvstvala, Ss1p13, Ssccptr, Sscofpmf, Ssnpm, Ssstateen, Sstc, Supm, Svade, Svinval, Svpbmt
+src/arch/riscv/isa.cc:347: info: RISC-V vector extension enabled, VLEN = 256 bits, ELEN = 64 bits
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/dev/serial/terminal.cc:174: warn: Sockets disabled, not accepting terminal connections
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.1.1-dev
+gem5 compiled Dec  8 2026 02:22:13
+gem5 started Dec  8 2026 02:44:05
+gem5 executing on 890792cdf912, pid 538975
+command line: ~/ztt-gem5-mut/build/RISCV/gem5.opt -d ~/ztt-ame-test/results/p3/witness/0552/case.KJgkvT/m5out --debug-flags=Exec --debug-file=exec.log ~/ztt-gem5-mut/example/ame_config.py --cpu minor --mem-size 128MiB --cmd ~/ztt-ame-test/results/p3/witness/0552/case.KJgkvT/probe.elf
+
+info: Standard input is not a terminal, disabling listeners.
+N=4 UDS=32 owner=0 MS=1
+src/dev/isa_fake.cc:59: warn: Device system.membus.badaddr_responder accessed by read to address 0 size=8. Access message: warn
+ACTUAL a1 0xf
+FAIL a1 expected=0xff actual=0xf
+ACTUAL amestatus 0x0
+gem5 exit: semi:ADP_Stopped_ApplicationExit at tick 112110000

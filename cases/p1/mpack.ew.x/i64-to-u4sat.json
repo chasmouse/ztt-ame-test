@@ -1,0 +1,94 @@
+{
+ "instruction": "mpack.ew.x",
+ "fields": {
+  "md": 8,
+  "rs1": 10,
+  "ms2": 2
+ },
+ "types": {
+  "m2": "0x40000040",
+  "m8": "0x20000004"
+ },
+ "tiles": {
+  "m2": [
+   "0x00000000",
+   "0x00000000",
+   "0x00000001",
+   "0x00000000",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0x7fffffff",
+   "0x00000000",
+   "0x80000000",
+   "0xfffffffe",
+   "0x7fffffff",
+   "0x00000001",
+   "0x80000000",
+   "0x00000002",
+   "0x00000000"
+  ],
+  "m3": [
+   "0xfffffffe",
+   "0xffffffff",
+   "0xffffffff",
+   "0x3fffffff",
+   "0x00000000",
+   "0xc0000000",
+   "0x00000003",
+   "0x00000000",
+   "0xfffffffd",
+   "0xffffffff",
+   "0xfffffff8",
+   "0x7fffffff",
+   "0x00000007",
+   "0x80000000",
+   "0xfffffffc",
+   "0xffffffff"
+  ],
+  "m8": [
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x76543210",
+   "0xfedcba98",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9"
+  ]
+ },
+ "registers": {
+  "a0": 4
+ },
+ "expect": {
+  "m8": [
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x20f0f010",
+   "0x00f030f0",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9",
+   "0x87654321",
+   "0x0fedcba9"
+  ],
+  "amestatus": 0,
+  "amefflags": 0,
+  "amexsat": 1
+ }
+}

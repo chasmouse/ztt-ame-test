@@ -1,0 +1,5 @@
+pools: T0=44, P1=5889, P3=4245
+build: ~/ztt-gem5-mut
+own: 321 (mutant, instruction) pairs without an own kill, 0 runs
+own: 200 of 521 (mutant, instruction) pairs now have an own kill
+stage own finished in 8s

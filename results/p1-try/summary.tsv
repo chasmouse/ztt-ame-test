@@ -1,0 +1,2 @@
+mconv.ew/fp32-to-fp16	PASS	-	-	False	99	ztt_mconv_ew	1.89
+mcolbcast.ew.x/U-fp16	PASS	-	-	True	99	ztt_mcolbcast_ew_x	1.96

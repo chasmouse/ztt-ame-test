@@ -1,0 +1,70 @@
+{
+ "instruction": "mmov.m.m",
+ "fields": {
+  "md": 8,
+  "ms": 1
+ },
+ "types": {
+  "m1": "0x00000004",
+  "m8": "0x00000004"
+ },
+ "tiles": {
+  "m1": [
+   "0x8965c32f",
+   "0x0fe3cb69",
+   "0x87a54d21",
+   "0x01ed4ba7",
+   "0x876b43e1",
+   "0x0f2dc5a9",
+   "0x8965c32f",
+   "0x0fe3cb69",
+   "0x87a54d21",
+   "0x01ed4ba7",
+   "0x876b43e1",
+   "0x0f2dc5a9",
+   "0x8965c32f",
+   "0x0fe3cb69",
+   "0x87a54d21",
+   "0x01ed4ba7"
+  ],
+  "m8": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ]
+ },
+ "expect": {
+  "m8": [
+   "0x8965c32f",
+   "0x0fe3cb69",
+   "0x87a54d21",
+   "0x01ed4ba7",
+   "0x876b43e1",
+   "0x0f2dc5a9",
+   "0x8965c32f",
+   "0x0fe3cb69",
+   "0x87a54d21",
+   "0x01ed4ba7",
+   "0x876b43e1",
+   "0x0f2dc5a9",
+   "0x8965c32f",
+   "0x0fe3cb69",
+   "0x87a54d21",
+   "0x01ed4ba7"
+  ],
+  "amestatus": 0
+ }
+}

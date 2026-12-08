@@ -1,0 +1,36 @@
+{
+ "instruction": "mmove16.x.m",
+ "fields": {
+  "rd": 11,
+  "ms2": 0,
+  "rs1": 10
+ },
+ "tiles": {
+  "m0": [
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ]
+ },
+ "registers": {
+  "a0": 32,
+  "a1": "0x7fffffffffffffff"
+ },
+ "expect": {
+  "a1": 0,
+  "amestatus": 0
+ }
+}

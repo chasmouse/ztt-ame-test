@@ -1,0 +1,91 @@
+{
+ "instruction": "mconv.ew",
+ "fields": {
+  "md": 4,
+  "ms1": 1
+ },
+ "types": {
+  "m1": "0x20300120",
+  "m2": "0x20300120",
+  "m4": "0x18000010"
+ },
+ "tiles": {
+  "m1": [
+   "0x00000000",
+   "0x80000000",
+   "0x7f800000",
+   "0xff800000",
+   "0x7fc00000",
+   "0x7f800001",
+   "0x7f7fffff",
+   "0xff7fffff",
+   "0x00800000",
+   "0x00000001",
+   "0x80000001",
+   "0x3f800000",
+   "0xbf800000",
+   "0x3f800001",
+   "0x3eaaaaab",
+   "0x35800000"
+  ],
+  "m2": [
+   "0x3fc00000",
+   "0xbfc00000",
+   "0x3f000000",
+   "0xbf000000",
+   "0x40200000",
+   "0xc0200000",
+   "0x40000000",
+   "0xc0000000",
+   "0x40800000",
+   "0xc0800000",
+   "0x3f400000",
+   "0xbf400000",
+   "0x3fa00000",
+   "0xbfa00000",
+   "0x3e000000",
+   "0x40c00000"
+  ],
+  "m4": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ]
+ },
+ "expect": {
+  "m4": [
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00010001",
+   "0x0001ffff",
+   "0x0001ffff",
+   "0x00010001",
+   "0xffff0001",
+   "0xffff0001",
+   "0xfffd0003",
+   "0xfffe0002",
+   "0xfffc0004",
+   "0xffff0001",
+   "0xffff0001",
+   "0x00060001"
+  ],
+  "amestatus": 0,
+  "amefflags": 17,
+  "amexsat": 0
+ }
+}

@@ -1,0 +1,115 @@
+== 02:28:12 stage baseline
+  8250/10178     739s  non-PASS=1557
+  8500/10178     761s  non-PASS=1557
+  8750/10178     782s  non-PASS=1557
+  9000/10178     803s  non-PASS=1557
+  9250/10178     825s  non-PASS=1557
+  9500/10178     846s  non-PASS=1557
+  9750/10178     867s  non-PASS=1557
+  10000/10178     891s  non-PASS=1557
+  10178/10178     906s  non-PASS=1557
+  mcolbcast.ew.x  PASS=84
+  mconv.ew        FAIL=21  PASS=2571
+  mfrintm.ew      FAIL=257  PASS=392
+  mfrintn.ew      FAIL=257  PASS=392
+  mfrintp.ew      FAIL=257  PASS=392
+  mfrintz.ew      FAIL=257  PASS=392
+  mmov.a.m        FAIL=2  PASS=170
+  mmov.m.a        PASS=170  UNRESOLVED=2
+  mmov.m.m        PASS=724
+  mmove16.m.x     PASS=258
+  mmove16.x.m     PASS=258
+  mmove32.m.x     PASS=258
+  mmove32.x.m     PASS=258
+  mmove64.m.x     PASS=258
+  mmove64.x.m     PASS=258
+  mmove8.m.x      PASS=258
+  mmove8.x.m      PASS=258
+  mpack.ew.x      FAIL=240  PASS=593
+  mrowbcast.ew.x  PASS=84
+  munpack.ew.x    FAIL=264  PASS=593
+stage baseline finished in 907s
+== 02:43:20 stage campaign
+pools: T0=44, P1=5889, P3=4245
+build: ~/ztt-gem5-mut
+campaign: 133 mutants, 9 not yet killed in scope, 71646 runs recorded, 9127 valid cases (506 of them UN probes judged by their baseline signature)
+T0: 0 runs for 9 mutants
+T0: killed in scope 0, remaining 9
+T1: 0 runs for 9 mutants
+T1: killed in scope 0, remaining 9
+T2: 0 runs for 9 mutants
+T2: killed in scope 0, remaining 9
+T3: 0 runs for 9 mutants
+T3: killed in scope 0, remaining 9
+stage campaign finished in 4s
+== 02:43:25 stage sweep
+pools: T0=44, P1=5889, P3=4245
+build: ~/ztt-gem5-mut
+sweep: 9 mutants still alive, 0 runs to try every case of their scope
+sweep result: killed=124  killed-out-of-scope-only=0  survived=9
+stage sweep finished in 8s
+== 02:43:33 stage own
+pools: T0=44, P1=5889, P3=4245
+build: ~/ztt-gem5-mut
+own: 321 (mutant, instruction) pairs without an own kill, 0 runs
+own: 200 of 521 (mutant, instruction) pairs now have an own kill
+stage own finished in 8s
+== 02:43:42 stage witness
+pools: T0=44, P1=5889, P3=4245
+build: ~/ztt-gem5-mut
+witness: 124 killing runs to re-run with artifacts
+witness: 124 reproduced, 0 did not reproduce (PASS on re-run)
+stage witness finished in 26s
+== 02:44:08 stage report
+pools: T0=44, P1=5889, P3=4245
+build: ~/ztt-gem5-mut
+status                       T0  T1  T2  T3
+killed                        50   44    3   27
+survived                       0    0    0    0
+T0 observed: missing-trap=1, value=49
+T1 observed: flags=4, unexpected-trap=6, unsupported-status=1, value=33
+T2 observed: flags=1, value=2
+T3 observed: flags=1, missing-trap=1, unexpected-trap=1, unresolved-setup=3, value=21
+
+survivors (no test distinguishes the mutant):
+   116 survived        zt_flags               float->float (host long double path): signalling NaN does not raise NV
+   143 survived        mask_boundary          register group alignment check removed
+   416 survived        zt_tuple               float<->int packing accepted
+   425 survived        zt_tuple               float<->int unpacking accepted
+   434 survived        zt_tuple               pack_factor > 4 accumulators no longer unsupported
+   486 survived        arith_replace          host long double path: floor replaced by ceil
+   487 survived        arith_replace          host long double path: nearbyint replaced by floor
+   488 survived        arith_replace          host long double path: ceil replaced by floor
+   489 survived        arith_replace          host long double path: trunc replaced by floor
+
+written: ~/ztt-ame-test/results/p3/mutants.json, summary.tsv, by-instruction.tsv
+stage report finished in 4s
+mutants: 133  被检出=124  存活=9
+first killed at tier: {'T0': 50, 'T1': 44, 'T2': 3, 'T3': 27}
+observed by the killing case: {'value': 105, 'unexpected-trap': 7, 'flags': 6, 'unresolved-setup': 3, 'missing-trap': 2, 'unsupported-status': 1}
+survivors by analysis: {'死代码': 5, '平台下不可达': 2, '规范允许的实现选择': 2} | not analysed: []
+mutation score: 124 / 133 = 0.932
+  mconv.ew        in scope= 49  killed=47  survived=2
+  mpack.ew.x      in scope= 52  killed=49  survived=3
+  munpack.ew.x    in scope= 54  killed=51  survived=3
+  mmov.m.m        in scope= 18  killed=17  survived=1
+  mmov.m.a        in scope= 21  killed=19  survived=2
+  mmov.a.m        in scope= 20  killed=19  survived=1
+  mcolbcast.ew.x  in scope= 26  killed=25  survived=1
+  mrowbcast.ew.x  in scope= 26  killed=25  survived=1
+  mfrintm.ew      in scope= 39  killed=37  survived=2
+  mfrintn.ew      in scope= 39  killed=37  survived=2
+  mfrintp.ew      in scope= 39  killed=37  survived=2
+  mfrintz.ew      in scope= 39  killed=37  survived=2
+  mmove8.m.x      in scope= 12  killed=12
+  mmove16.m.x     in scope= 12  killed=12
+  mmove32.m.x     in scope= 12  killed=12
+  mmove64.m.x     in scope= 12  killed=12
+  mmove8.x.m      in scope= 13  killed=13
+  mmove16.x.m     in scope= 13  killed=13
+  mmove32.x.m     in scope= 13  killed=13
+  mmove64.x.m     in scope= 12  killed=12
+written ~/ztt-ame-test/docs/03-mutation/p3-mutants.md
+133 mutants: killed=124, killed-out-of-scope-only=0, survived=9
+written results/p3-mutants-summary.tsv , results/p3-by-instruction.tsv and results/p3-stress-by-instruction.tsv
+== 02:44:12 done

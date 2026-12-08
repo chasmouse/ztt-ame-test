@@ -1,0 +1,72 @@
+{
+ "instruction": "mconv.ew",
+ "fields": {
+  "md": 3,
+  "ms1": 1
+ },
+ "types": {
+  "m1": "0x20300110",
+  "m3": "0x14300110"
+ },
+ "tiles": {
+  "m1": [
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0",
+   "0x42b042b0"
+  ],
+  "m3": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ]
+ },
+ "expect": {
+  "m3": [
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580",
+   "0x55805580"
+  ],
+  "amestatus": 0,
+  "amefflags": 0,
+  "amexsat": 0
+ }
+}

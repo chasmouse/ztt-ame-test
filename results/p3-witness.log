@@ -1,0 +1,5 @@
+pools: T0=44, P1=5889, P3=4245
+build: ~/ztt-gem5-mut
+witness: 124 killing runs to re-run with artifacts
+witness: 124 reproduced, 0 did not reproduce (PASS on re-run)
+stage witness finished in 26s

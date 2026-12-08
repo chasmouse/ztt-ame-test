@@ -1,0 +1,23 @@
+pools: T0=44, P1=5889, P3=4245
+build: ~/ztt-gem5-mut
+status                       T0  T1  T2  T3
+killed                        50   44    3   27
+survived                       0    0    0    0
+T0 observed: missing-trap=1, value=49
+T1 observed: flags=4, unexpected-trap=6, unsupported-status=1, value=33
+T2 observed: flags=1, value=2
+T3 observed: flags=1, missing-trap=1, unexpected-trap=1, unresolved-setup=3, value=21
+
+survivors (no test distinguishes the mutant):
+   116 survived        zt_flags               float->float (host long double path): signalling NaN does not raise NV
+   143 survived        mask_boundary          register group alignment check removed
+   416 survived        zt_tuple               float<->int packing accepted
+   425 survived        zt_tuple               float<->int unpacking accepted
+   434 survived        zt_tuple               pack_factor > 4 accumulators no longer unsupported
+   486 survived        arith_replace          host long double path: floor replaced by ceil
+   487 survived        arith_replace          host long double path: nearbyint replaced by floor
+   488 survived        arith_replace          host long double path: ceil replaced by floor
+   489 survived        arith_replace          host long double path: trunc replaced by floor
+
+written: ~/ztt-ame-test/results/p3/mutants.json, summary.tsv, by-instruction.tsv
+stage report finished in 4s

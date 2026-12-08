@@ -1,0 +1,12 @@
+pools: T0=44, P1=5889, P3=4245
+build: ~/ztt-gem5-mut
+campaign: 133 mutants, 9 not yet killed in scope, 71646 runs recorded, 9127 valid cases (506 of them UN probes judged by their baseline signature)
+T0: 0 runs for 9 mutants
+T0: killed in scope 0, remaining 9
+T1: 0 runs for 9 mutants
+T1: killed in scope 0, remaining 9
+T2: 0 runs for 9 mutants
+T2: killed in scope 0, remaining 9
+T3: 0 runs for 9 mutants
+T3: killed in scope 0, remaining 9
+stage campaign finished in 4s

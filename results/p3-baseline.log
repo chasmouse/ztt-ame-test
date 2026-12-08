@@ -1,0 +1,65 @@
+pools: T0=44, P1=5889, P3=4245
+build: ~/ztt-gem5-mut
+baseline: 10178 cases to run (0 already recorded)
+  250/10178      24s  non-PASS=0
+  500/10178      45s  non-PASS=0
+  750/10178      69s  non-PASS=0
+  1000/10178      94s  non-PASS=0
+  1250/10178     118s  non-PASS=0
+  1500/10178     142s  non-PASS=0
+  1750/10178     164s  non-PASS=0
+  2000/10178     186s  non-PASS=0
+  2250/10178     208s  non-PASS=12
+  2500/10178     231s  non-PASS=40
+  2750/10178     253s  non-PASS=53
+  3000/10178     276s  non-PASS=62
+  3250/10178     300s  non-PASS=78
+  3500/10178     324s  non-PASS=97
+  3750/10178     346s  non-PASS=194
+  4000/10178     367s  non-PASS=289
+  4250/10178     389s  non-PASS=376
+  4500/10178     413s  non-PASS=544
+  4750/10178     436s  non-PASS=599
+  5000/10178     457s  non-PASS=605
+  5250/10178     478s  non-PASS=758
+  5500/10178     499s  non-PASS=934
+  5750/10178     521s  non-PASS=1105
+  6000/10178     543s  non-PASS=1237
+  6250/10178     565s  non-PASS=1300
+  6500/10178     588s  non-PASS=1491
+  6750/10178     610s  non-PASS=1557
+  7000/10178     633s  non-PASS=1557
+  7250/10178     654s  non-PASS=1557
+  7500/10178     677s  non-PASS=1557
+  7750/10178     697s  non-PASS=1557
+  8000/10178     718s  non-PASS=1557
+  8250/10178     739s  non-PASS=1557
+  8500/10178     761s  non-PASS=1557
+  8750/10178     782s  non-PASS=1557
+  9000/10178     803s  non-PASS=1557
+  9250/10178     825s  non-PASS=1557
+  9500/10178     846s  non-PASS=1557
+  9750/10178     867s  non-PASS=1557
+  10000/10178     891s  non-PASS=1557
+  10178/10178     906s  non-PASS=1557
+  mcolbcast.ew.x  PASS=84
+  mconv.ew        FAIL=21  PASS=2571
+  mfrintm.ew      FAIL=257  PASS=392
+  mfrintn.ew      FAIL=257  PASS=392
+  mfrintp.ew      FAIL=257  PASS=392
+  mfrintz.ew      FAIL=257  PASS=392
+  mmov.a.m        FAIL=2  PASS=170
+  mmov.m.a        PASS=170  UNRESOLVED=2
+  mmov.m.m        PASS=724
+  mmove16.m.x     PASS=258
+  mmove16.x.m     PASS=258
+  mmove32.m.x     PASS=258
+  mmove32.x.m     PASS=258
+  mmove64.m.x     PASS=258
+  mmove64.x.m     PASS=258
+  mmove8.m.x      PASS=258
+  mmove8.x.m      PASS=258
+  mpack.ew.x      FAIL=240  PASS=593
+  mrowbcast.ew.x  PASS=84
+  munpack.ew.x    FAIL=264  PASS=593
+stage baseline finished in 907s

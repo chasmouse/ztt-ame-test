@@ -1,0 +1,140 @@
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              EXEC (Executable file)
+  Machine:                           RISC-V
+  Version:                           0x1
+  Entry point address:               0x80000000
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          35736 (bytes into file)
+  Flags:                             0x5, RVC, double-float ABI
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         2
+  Size of section headers:           64 (bytes)
+  Number of section headers:         19
+  Section header string table index: 18
+
+Program Headers:
+  Type           Offset             VirtAddr           PhysAddr
+                 FileSiz            MemSiz              Flags  Align
+  RISCV_ATTRIBUT 0x0000000000001eb8 0x0000000000000000 0x0000000000000000
+                 0x0000000000000057 0x0000000000000000  R      0x1
+  LOAD           0x0000000000001000 0x0000000080000000 0x0000000080000000
+                 0x0000000000000eb8 0x00000000004016c0  RWE    0x1000
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .riscv.attributes 
+   01     .text .rodata .data .bss .stack 
+
+Symbol table '.symtab' contains 98 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000080000000     0 SECTION LOCAL  DEFAULT    1 .text
+     2: 0000000080000a20     0 SECTION LOCAL  DEFAULT    2 .rodata
+     3: 0000000080000ce0     0 SECTION LOCAL  DEFAULT    3 .data
+     4: 0000000080000ec0     0 SECTION LOCAL  DEFAULT    4 .bss
+     5: 00000000800016c0     0 SECTION LOCAL  DEFAULT    5 .stack
+     6: 0000000000000000     0 SECTION LOCAL  DEFAULT    6 .riscv.attributes
+     7: 0000000000000000     0 SECTION LOCAL  DEFAULT    7 .debug_line
+     8: 0000000000000000     0 SECTION LOCAL  DEFAULT    8 .debug_line_str
+     9: 0000000000000000     0 SECTION LOCAL  DEFAULT    9 .debug_info
+    10: 0000000000000000     0 SECTION LOCAL  DEFAULT   10 .debug_abbrev
+    11: 0000000000000000     0 SECTION LOCAL  DEFAULT   11 .debug_aranges
+    12: 0000000000000000     0 SECTION LOCAL  DEFAULT   12 .debug_str
+    13: 0000000000000000     0 SECTION LOCAL  DEFAULT   13 .debug_loclists
+    14: 0000000000000000     0 SECTION LOCAL  DEFAULT   14 .debug_rnglists
+    15: 0000000000000000     0 SECTION LOCAL  DEFAULT   15 .debug_frame
+    16: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS ccUb6pcH.o
+    17: 0000000080000000     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    18: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS runtime.c
+    19: 000000008000003a    22 FUNC    LOCAL  DEFAULT    1 semihost_call
+    20: 000000008000003a     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    21: 000000008000003e     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    22: 000000008000004a     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    23: 0000000080000050   198 FUNC    LOCAL  DEFAULT    1 put_unsigned
+    24: 0000000080000050     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    25: 0000000080000116   144 FUNC    LOCAL  DEFAULT    1 write_stream.part.0
+    26: 0000000080000116     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    27: 0000000080000186     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    28: 0000000080000192     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    29: 00000000800001a6   796 FUNC    LOCAL  DEFAULT    1 vfprintf_impl
+    30: 00000000800001a6     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    31: 00000000800004c2     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    32: 00000000800004e4     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    33: 0000000080000ec0  2048 OBJECT  LOCAL  DEFAULT    4 command.0
+    34: 0000000080000ce0    40 OBJECT  LOCAL  DEFAULT    3 stderr_file
+    35: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS main.c
+    36: 00000000800005e6    46 FUNC    LOCAL  DEFAULT    1 exit_from_trap
+    37: 00000000800005e6     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    38: 00000000800005fe     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    39: 000000008000060a     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    40: 0000000080000614     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    41: 0000000080000696     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    42: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS cc8qDGqh.o
+    43: 000000008000072c     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    44: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS ccCEN9Jk.o
+    45: 000000008000073c     0 NOTYPE  LOCAL  DEFAULT    1 $d
+    46: 0000000080000740     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    47: 0000000080000750     0 NOTYPE  LOCAL  DEFAULT    1 $d
+    48: 0000000080000754     0 NOTYPE  LOCAL  DEFAULT    1 $x
+    49: 000000008000075c     0 NOTYPE  LOCAL  DEFAULT    1 $d
+    50: 0000000080000760     0 NOTYPE  LOCAL  DEFAULT    1 $x
+    51: 000000008000076c     0 NOTYPE  LOCAL  DEFAULT    1 $d
+    52: 0000000080000770     0 NOTYPE  LOCAL  DEFAULT    1 $x
+    53: 0000000080000784     0 NOTYPE  LOCAL  DEFAULT    1 $d
+    54: 0000000080000788     0 NOTYPE  LOCAL  DEFAULT    1 $x
+    55: 000000008000079c     0 NOTYPE  LOCAL  DEFAULT    1 $d
+    56: 00000000800007a0     0 NOTYPE  LOCAL  DEFAULT    1 $x
+    57: 00000000800007b4     0 NOTYPE  LOCAL  DEFAULT    1 $d
+    58: 00000000800007b8     0 NOTYPE  LOCAL  DEFAULT    1 $x
+    59: 00000000800007cc     0 NOTYPE  LOCAL  DEFAULT    1 $d
+    60: 00000000800007d0     0 NOTYPE  LOCAL  DEFAULT    1 $x
+    61: 00000000800007e4     0 NOTYPE  LOCAL  DEFAULT    1 $d
+    62: 00000000800007e8     0 NOTYPE  LOCAL  DEFAULT    1 $x
+    63: 0000000080000814     0 NOTYPE  LOCAL  DEFAULT    1 $d
+    64: 0000000080000818     0 NOTYPE  LOCAL  DEFAULT    1 $x
+    65: 0000000080000830     0 NOTYPE  LOCAL  DEFAULT    1 $d
+    66: 0000000080000834     0 NOTYPE  LOCAL  DEFAULT    1 $x
+    67: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS case.c
+    68: 000000008000083c     0 NOTYPE  LOCAL  DEFAULT    1 $xrv64i2p1_m2p0_[...]
+    69: 0000000080000c98    64 OBJECT  LOCAL  DEFAULT    2 want_0
+    70: 0000000080000e68     0 NOTYPE  GLOBAL DEFAULT    3 state_3
+    71: 0000000080000e50     0 NOTYPE  GLOBAL DEFAULT    3 ztt_initial_status
+    72: 00000000800014e0     0 NOTYPE  GLOBAL DEFAULT    3 __global_pointer$
+    73: 000000008000072c    14 FUNC    GLOBAL DEFAULT    1 ztt_trap_entry
+    74: 00000000800004e4   258 FUNC    GLOBAL DEFAULT    1 ztt_baremetal_start
+    75: 0000000080000d10     0 NOTYPE  GLOBAL DEFAULT    3 input_0
+    76: 00000000800016c0     0 NOTYPE  GLOBAL DEFAULT    4 __bss_end
+    77: 0000000080000e58     0 NOTYPE  GLOBAL DEFAULT    3 state_1
+    78: 0000000080000e70     0 NOTYPE  GLOBAL DEFAULT    3 output_0
+    79: 00000000800004c2    34 FUNC    GLOBAL DEFAULT    1 fprintf
+    80: 00000000804016c0     0 NOTYPE  GLOBAL DEFAULT    5 __stack_top
+    81: 000000008000083c   484 FUNC    GLOBAL DEFAULT    1 verify_generated
+    82: 0000000080000000    58 FUNC    GLOBAL DEFAULT    1 _start
+    83: 000000008000073c     0 NOTYPE  GLOBAL DEFAULT    1 ztt_generated
+    84: 0000000080000614   130 FUNC    GLOBAL DEFAULT    1 ztt_report_trap
+    85: 0000000080000eb8     0 NOTYPE  GLOBAL DEFAULT    3 __data_end
+    86: 0000000080000ec0     0 NOTYPE  GLOBAL DEFAULT    4 __bss_start
+    87: 0000000080000696   150 FUNC    GLOBAL DEFAULT    1 main
+    88: 0000000080000eb0     8 OBJECT  GLOBAL DEFAULT    3 stderr
+    89: 0000000080000e10     0 NOTYPE  GLOBAL DEFAULT    3 input_4
+    90: 00000000800016c0     0 NOTYPE  GLOBAL DEFAULT    5 __stack_bottom
+    91: 0000000080000d90     0 NOTYPE  GLOBAL DEFAULT    3 input_2
+    92: 0000000080000cd8     8 OBJECT  GLOBAL DEFAULT    2 ztt_expected_mcause
+    93: 0000000080000e60     0 NOTYPE  GLOBAL DEFAULT    3 state_2
+    94: 0000000080000dd0     0 NOTYPE  GLOBAL DEFAULT    3 input_3
+    95: 0000000080000d50     0 NOTYPE  GLOBAL DEFAULT    3 input_1
+    96: 00000000800007e4     0 NOTYPE  GLOBAL DEFAULT    1 ztt_target
+    97: 0000000080000ce0     0 NOTYPE  GLOBAL DEFAULT    3 __data_start
+Attribute Section: riscv
+File Attributes
+  Tag_RISCV_stack_align: 16-bytes
+  Tag_RISCV_arch: "rv64i2p1_m2p0_a2p1_f2p2_d2p2_c2p0_zicsr2p0_zifencei2p0_zmmul1p0"
+  Tag_RISCV_priv_spec: 1
+  Tag_RISCV_priv_spec_minor: 11

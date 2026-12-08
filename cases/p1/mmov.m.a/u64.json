@@ -1,0 +1,134 @@
+{
+ "instruction": "mmov.m.a",
+ "fields": {
+  "md": 8,
+  "acc": 0
+ },
+ "types": {
+  "acc0": "0x00000040",
+  "m2": "0x00000040",
+  "m8": "0x00000040"
+ },
+ "tiles": {
+  "m2": [
+   "0x7f4a8118",
+   "0x9e3779b9",
+   "0xfe94fd2d",
+   "0x3c6ef372",
+   "0x7ddf7942",
+   "0xdaa66d2c",
+   "0xfd29f557",
+   "0x78dde6e5",
+   "0x7c74716c",
+   "0x1715609f",
+   "0xfbbeed81",
+   "0xb54cda58",
+   "0x7b096996",
+   "0x53845412",
+   "0xfa53e5ab",
+   "0xf1bbcdcb"
+  ],
+  "m3": [
+   "0x799e61c0",
+   "0x8ff34785",
+   "0xf8e8ddd5",
+   "0x2e2ac13e",
+   "0x783359ea",
+   "0xcc623af8",
+   "0xf77dd5ff",
+   "0x6a99b4b1",
+   "0x76c85214",
+   "0x08d12e6b",
+   "0xf612ce29",
+   "0xa708a824",
+   "0x755d4a3e",
+   "0x454021de",
+   "0xf4a7c653",
+   "0xe3779b97"
+  ],
+  "m8": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ],
+  "m9": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ]
+ },
+ "before": [
+  [
+   "mmov.a.m",
+   {
+    "acc": 0,
+    "ms": 2
+   }
+  ]
+ ],
+ "expect": {
+  "m8": [
+   "0x7f4a8118",
+   "0x9e3779b9",
+   "0xfe94fd2d",
+   "0x3c6ef372",
+   "0x7ddf7942",
+   "0xdaa66d2c",
+   "0xfd29f557",
+   "0x78dde6e5",
+   "0x7c74716c",
+   "0x1715609f",
+   "0xfbbeed81",
+   "0xb54cda58",
+   "0x7b096996",
+   "0x53845412",
+   "0xfa53e5ab",
+   "0xf1bbcdcb"
+  ],
+  "m9": [
+   "0x799e61c0",
+   "0x8ff34785",
+   "0xf8e8ddd5",
+   "0x2e2ac13e",
+   "0x783359ea",
+   "0xcc623af8",
+   "0xf77dd5ff",
+   "0x6a99b4b1",
+   "0x76c85214",
+   "0x08d12e6b",
+   "0xf612ce29",
+   "0xa708a824",
+   "0x755d4a3e",
+   "0x454021de",
+   "0xf4a7c653",
+   "0xe3779b97"
+  ],
+  "amestatus": 0
+ }
+}

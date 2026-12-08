@@ -1,0 +1,94 @@
+{
+ "instruction": "munpack.ew.x",
+ "fields": {
+  "md": 8,
+  "rs1": 10,
+  "ms2": 1
+ },
+ "types": {
+  "m8": "0x00000020",
+  "m1": "0x00000004"
+ },
+ "tiles": {
+  "m8": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ],
+  "m1": [
+   "0x4d6f81a3",
+   "0xc5e7092b",
+   "0x7092b4d6",
+   "0xf81a3c5e",
+   "0xa3c5e709",
+   "0x2b4d6f81",
+   "0xd6f81a3c",
+   "0x5e7092b4",
+   "0x88888888",
+   "0x88888888",
+   "0x3c5e7092",
+   "0xb4d6f81a",
+   "0x6f81a3c5",
+   "0xe7092b4d",
+   "0x92b4d6f8",
+   "0x1a3c5e70"
+  ]
+ },
+ "registers": {
+  "a0": 4
+ },
+ "expect": {
+  "m8": [
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008",
+   "0x00000008"
+  ],
+  "m1": [
+   "0x4d6f81a3",
+   "0xc5e7092b",
+   "0x7092b4d6",
+   "0xf81a3c5e",
+   "0xa3c5e709",
+   "0x2b4d6f81",
+   "0xd6f81a3c",
+   "0x5e7092b4",
+   "0x88888888",
+   "0x88888888",
+   "0x3c5e7092",
+   "0xb4d6f81a",
+   "0x6f81a3c5",
+   "0xe7092b4d",
+   "0x92b4d6f8",
+   "0x1a3c5e70"
+  ],
+  "amestatus": 0,
+  "amefflags": 0,
+  "amexsat": 0
+ }
+}

@@ -1,0 +1,7 @@
+riscv64-unknown-elf-gcc -mabi=lp64d -O2 -g -Wall -Wextra -Werror -ffreestanding -fno-builtin -mcmodel=medany -fno-unwind-tables -fno-asynchronous-unwind-tables -ffunction-sections -fdata-sections -DCASE_CUSTOM -I~/ztt-gem5-mut/example/common/include -I~/AME_Dialect_测试指南/isa -march=rv64gc -fno-tree-vectorize ~/ztt-gem5-mut/example/common/crt0.S ~/ztt-gem5-mut/example/common/runtime.c ~/AME_Dialect_测试指南/isa/main.c ~/AME_Dialect_测试指南/isa/trap.S ~/ztt-ame-test/results/p3/witness/0553/case.7mQzhk/case.S ~/ztt-ame-test/results/p3/witness/0553/case.7mQzhk/case.c -nostdlib -static -Wl\,-T\,~/ztt-gem5-mut/example/common/link.ld -Wl\,--gc-sections -Wl\,--build-id=none -o ~/ztt-ame-test/results/p3/witness/0553/case.7mQzhk/probe.elf 
+riscv64-unknown-elf-gcc (13.2.0-11ubuntu1+12) 13.2.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: ~/ztt-ame-test/results/p3/witness/0553/case.7mQzhk/probe.elf has a LOAD segment with RWX permissions

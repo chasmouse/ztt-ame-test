@@ -1,0 +1,2 @@
+a1 0x58d8
+amestatus 0x0

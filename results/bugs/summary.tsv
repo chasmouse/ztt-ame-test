@@ -1,0 +1,7 @@
+mfrintm.ew/BUG-001-mfrintm-fp16-1.5	FAIL	-	-	False	99	ztt_mfrintm_ew	1.99
+mconv.ew/BUG-002-mconv-i128-fp32-rtz	FAIL	-	-	False	99	ztt_mconv_ew	1.99
+mconv.ew/BUG-002-mconv-i128-fp32-rne	FAIL	-	-	False	99	ztt_mconv_ew	1.98
+mconv.ew/BUG-002-mconv-i128-fp32-double-rounding	FAIL	-	-	False	99	ztt_mconv_ew	2.09
+mfrintn.ew/BUG-001-mfrintn-fp16-1.5	FAIL	-	-	False	99	ztt_mfrintn_ew	1.99
+mfrintp.ew/BUG-001-mfrintp-fp16-1.5	FAIL	-	-	False	99	ztt_mfrintp_ew	2.03
+mfrintz.ew/BUG-001-mfrintz-fp16-1.5	FAIL	-	-	False	99	ztt_mfrintz_ew	2.01

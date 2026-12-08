@@ -1,0 +1,13 @@
+{
+ "instruction": "msettyp",
+ "fields": {
+  "md": 2,
+  "rs1": 10
+ },
+ "registers": {
+  "a0": "0x2c300140"
+ },
+ "expect": {
+  "amestatus": 0
+ }
+}

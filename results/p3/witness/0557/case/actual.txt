@@ -1,0 +1,2 @@
+a1 0xffffffffffffff00
+amestatus 0x0

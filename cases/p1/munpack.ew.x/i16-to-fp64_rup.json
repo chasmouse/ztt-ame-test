@@ -1,0 +1,130 @@
+{
+ "instruction": "munpack.ew.x",
+ "fields": {
+  "md": 2,
+  "rs1": 10,
+  "ms2": 8
+ },
+ "types": {
+  "m2": "0x2cf00140",
+  "m8": "0x40000010"
+ },
+ "tiles": {
+  "m2": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ],
+  "m3": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ],
+  "m8": [
+   "0x01020101",
+   "0x01040103",
+   "0x01060105",
+   "0x01080107",
+   "0x010a0109",
+   "0x010c010b",
+   "0x010e010d",
+   "0x0110010f",
+   "0x00010000",
+   "0x7fffffff",
+   "0x7ffe8000",
+   "0x00028001",
+   "0x3ffffffe",
+   "0x0003c000",
+   "0x7ff8fffd",
+   "0xfffc8007"
+  ]
+ },
+ "registers": {
+  "a0": 1
+ },
+ "expect": {
+  "m2": [
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x3ff00000",
+   "0x00000000",
+   "0xbff00000",
+   "0x00000000",
+   "0x40dfffc0",
+   "0x00000000",
+   "0xc0e00000",
+   "0x00000000",
+   "0x40dfff80",
+   "0x00000000",
+   "0xc0dfffc0",
+   "0x00000000",
+   "0x40000000"
+  ],
+  "m3": [
+   "0x00000000",
+   "0xc0000000",
+   "0x00000000",
+   "0x40cfff80",
+   "0x00000000",
+   "0xc0d00000",
+   "0x00000000",
+   "0x40080000",
+   "0x00000000",
+   "0xc0080000",
+   "0x00000000",
+   "0x40dffe00",
+   "0x00000000",
+   "0xc0dffe40",
+   "0x00000000",
+   "0xc0100000"
+  ],
+  "m8": [
+   "0x01020101",
+   "0x01040103",
+   "0x01060105",
+   "0x01080107",
+   "0x010a0109",
+   "0x010c010b",
+   "0x010e010d",
+   "0x0110010f",
+   "0x00010000",
+   "0x7fffffff",
+   "0x7ffe8000",
+   "0x00028001",
+   "0x3ffffffe",
+   "0x0003c000",
+   "0x7ff8fffd",
+   "0xfffc8007"
+  ],
+  "amestatus": 0,
+  "amefflags": 0,
+  "amexsat": 0
+ }
+}

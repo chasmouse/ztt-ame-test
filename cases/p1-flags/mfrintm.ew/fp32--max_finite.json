@@ -1,0 +1,72 @@
+{
+ "instruction": "mfrintm.ew",
+ "fields": {
+  "md": 8,
+  "ms1": 1
+ },
+ "types": {
+  "m1": "0x20300120",
+  "m8": "0x20300120"
+ },
+ "tiles": {
+  "m1": [
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff"
+  ],
+  "m8": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ]
+ },
+ "expect": {
+  "m8": [
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff",
+   "0xff7fffff"
+  ],
+  "amestatus": 0,
+  "amefflags": 0,
+  "amexsat": 0
+ }
+}

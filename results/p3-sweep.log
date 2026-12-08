@@ -1,0 +1,5 @@
+pools: T0=44, P1=5889, P3=4245
+build: ~/ztt-gem5-mut
+sweep: 9 mutants still alive, 0 runs to try every case of their scope
+sweep result: killed=124  killed-out-of-scope-only=0  survived=9
+stage sweep finished in 8s

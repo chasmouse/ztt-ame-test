@@ -1,0 +1,74 @@
+{
+ "instruction": "mrowbcast.ew.x",
+ "fields": {
+  "md": 8,
+  "rs1": 10,
+  "ms2": 1
+ },
+ "types": {
+  "m1": "0x40000020",
+  "m8": "0x40000020"
+ },
+ "tiles": {
+  "m1": [
+   "0xffffffff",
+   "0x00000002",
+   "0x00000003",
+   "0xfffffffc",
+   "0x00000005",
+   "0x00000006",
+   "0xfffffff9",
+   "0x00000008",
+   "0x00000009",
+   "0xfffffff6",
+   "0x0000000b",
+   "0x0000000c",
+   "0xfffffff3",
+   "0x0000000e",
+   "0x0000000f",
+   "0xfffffff0"
+  ],
+  "m8": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ]
+ },
+ "registers": {
+  "a0": -4294967296
+ },
+ "expect": {
+  "m8": [
+   "0xffffffff",
+   "0x00000002",
+   "0x00000003",
+   "0xfffffffc",
+   "0xffffffff",
+   "0x00000002",
+   "0x00000003",
+   "0xfffffffc",
+   "0xffffffff",
+   "0x00000002",
+   "0x00000003",
+   "0xfffffffc",
+   "0xffffffff",
+   "0x00000002",
+   "0x00000003",
+   "0xfffffffc"
+  ],
+  "amestatus": 0
+ }
+}

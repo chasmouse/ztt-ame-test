@@ -1,0 +1,71 @@
+{
+ "instruction": "mmov.m.m",
+ "fields": {
+  "md": 8,
+  "ms": 4
+ },
+ "types": {
+  "m4": "0x000000ff",
+  "m8": "0x000000ff"
+ },
+ "tiles": {
+  "m4": [
+   "0x9e377a02",
+   "0x3c6ef3b3",
+   "0xdaa66d64",
+   "0x78dde715",
+   "0x171560c6",
+   "0xb54cda77",
+   "0x53845428",
+   "0xf1bbcdd9",
+   "0x8ff3478a",
+   "0x2e2ac13b",
+   "0xcc623aec",
+   "0x6a99b49d",
+   "0x08d12e4e",
+   "0xa708a7ff",
+   "0x454021b0",
+   "0xe3779b61"
+  ],
+  "m8": [
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef"
+  ]
+ },
+ "initial_status": 1,
+ "expect": {
+  "m8": [
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef",
+   "0xdeadbeef"
+  ],
+  "amestatus": 1
+ }
+}

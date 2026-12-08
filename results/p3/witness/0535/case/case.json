@@ -1,0 +1,19 @@
+{
+  "instruction": "mmove64.m.x",
+  "fields": {
+    "md": 0,
+    "rs2": 11,
+    "rs1": 10
+  },
+  "tiles": {
+    "m0": ["0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB"]
+  },
+  "registers": {
+    "a0": 3,
+    "a1": "0x1111222233334444"
+  },
+  "expect": {
+    "m0": ["0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0x33334444", "0x11112222", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB", "0xAAAABBBB"],
+    "amestatus": 0
+  }
+}

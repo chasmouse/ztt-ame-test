@@ -1,0 +1,130 @@
+{
+ "instruction": "munpack.ew.x",
+ "fields": {
+  "md": 8,
+  "rs1": 10,
+  "ms2": 1
+ },
+ "types": {
+  "m8": "0x40000040",
+  "m1": "0x40000008"
+ },
+ "tiles": {
+  "m8": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ],
+  "m9": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ],
+  "m1": [
+   "0x18110a03",
+   "0x342d261f",
+   "0x5049423b",
+   "0x6c655e57",
+   "0x1b140d06",
+   "0x37302922",
+   "0x534c453e",
+   "0x6f68615a",
+   "0x817e807f",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x211a130c",
+   "0x3d362f28",
+   "0x59524b44",
+   "0x756e6760"
+  ]
+ },
+ "registers": {
+  "a0": 2
+ },
+ "expect": {
+  "m8": [
+   "0x0000007f",
+   "0x00000000",
+   "0xffffff80",
+   "0xffffffff",
+   "0x0000007e",
+   "0x00000000",
+   "0xffffff81",
+   "0xffffffff",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000"
+  ],
+  "m9": [
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000"
+  ],
+  "m1": [
+   "0x18110a03",
+   "0x342d261f",
+   "0x5049423b",
+   "0x6c655e57",
+   "0x1b140d06",
+   "0x37302922",
+   "0x534c453e",
+   "0x6f68615a",
+   "0x817e807f",
+   "0x00000000",
+   "0x00000000",
+   "0x00000000",
+   "0x211a130c",
+   "0x3d362f28",
+   "0x59524b44",
+   "0x756e6760"
+  ],
+  "amestatus": 0,
+  "amefflags": 0,
+  "amexsat": 0
+ }
+}

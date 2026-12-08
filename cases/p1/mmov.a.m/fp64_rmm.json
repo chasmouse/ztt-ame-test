@@ -1,0 +1,134 @@
+{
+ "instruction": "mmov.a.m",
+ "fields": {
+  "acc": 0,
+  "ms": 2
+ },
+ "types": {
+  "acc0": "0x2d300140",
+  "m2": "0x2d300140",
+  "m8": "0x2d300140"
+ },
+ "tiles": {
+  "m2": [
+   "0x00000001",
+   "0x00100000",
+   "0x00009e37",
+   "0x80600000",
+   "0x00013c6f",
+   "0x00b00000",
+   "0x0001daa5",
+   "0x81000000",
+   "0x000278dd",
+   "0x01500000",
+   "0x00031713",
+   "0x81a00000",
+   "0x0003b54b",
+   "0x01f00000",
+   "0x00045381",
+   "0x82400000"
+  ],
+  "m3": [
+   "0x0004f1b9",
+   "0x02900000",
+   "0x00058fef",
+   "0x82e00000",
+   "0x00062e27",
+   "0x03300000",
+   "0x0006cc5d",
+   "0x83800000",
+   "0x00076a95",
+   "0x03d00000",
+   "0x000808cb",
+   "0x84200000",
+   "0x0008a703",
+   "0x04700000",
+   "0x00094539",
+   "0x84c00000"
+  ],
+  "m8": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ],
+  "m9": [
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff",
+   "0xffffffff"
+  ]
+ },
+ "after": [
+  [
+   "mmov.m.a",
+   {
+    "md": 8,
+    "acc": 0
+   }
+  ]
+ ],
+ "expect": {
+  "m8": [
+   "0x00000001",
+   "0x00100000",
+   "0x00009e37",
+   "0x80600000",
+   "0x00013c6f",
+   "0x00b00000",
+   "0x0001daa5",
+   "0x81000000",
+   "0x000278dd",
+   "0x01500000",
+   "0x00031713",
+   "0x81a00000",
+   "0x0003b54b",
+   "0x01f00000",
+   "0x00045381",
+   "0x82400000"
+  ],
+  "m9": [
+   "0x0004f1b9",
+   "0x02900000",
+   "0x00058fef",
+   "0x82e00000",
+   "0x00062e27",
+   "0x03300000",
+   "0x0006cc5d",
+   "0x83800000",
+   "0x00076a95",
+   "0x03d00000",
+   "0x000808cb",
+   "0x84200000",
+   "0x0008a703",
+   "0x04700000",
+   "0x00094539",
+   "0x84c00000"
+  ],
+  "amestatus": 0
+ }
+}

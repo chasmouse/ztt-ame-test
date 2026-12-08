@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Simulator outputs are regenerable; keep the small evidence files per case
+# (case.json, case.S, case.c, probe.dis, probe.readelf, run.log, target.log,
+# actual.txt, harness.log) and the aggregate results.jsonl / summary.tsv.
+results/**/m5out/
+results/**/*.elf
+results/**/*.o
+results/one/
+
+# editor leftovers
+*.swp
+*.save
+
+# P3 mutation campaign: scratch dirs of interrupted runs and temporary archives
+results/p3/scratch/
+*.tar

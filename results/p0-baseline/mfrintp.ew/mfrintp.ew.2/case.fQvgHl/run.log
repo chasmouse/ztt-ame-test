@@ -1,0 +1,27 @@
+~/AME_gem5-ztt-v0.6-dev/build/RISCV/gem5.opt -d ~/ztt-ame-test/results/p0-baseline/mfrintp.ew/mfrintp.ew.2/case.fQvgHl/m5out --debug-flags=Exec --debug-file=exec.log ~/AME_gem5-ztt-v0.6-dev/example/ame_config.py --cpu minor --mem-size 128MiB --cmd ~/ztt-ame-test/results/p0-baseline/mfrintp.ew/mfrintp.ew.2/case.fQvgHl/probe.elf 
+Global frequency set at 1000000000000 ticks per second
+warn: No dot file generated. Please install pydot to generate the dot file and pdf.
+src/mem/dram_interface.cc:691: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (128 Mbytes)
+src/arch/generic/semihosting.cc:130: info: Semihosting: Shifting elapsed ticks by 8 bits.
+warn: RISC-V profile RVA23S64 has mandatory extensions not implemented/reportable by this gem5 configuration: H, Za64rs, Zawrs, Zcmop, Ziccamoa, Ziccif, Zicclsm, Ziccrse, Zihintntl, Zimop, Zkt, Zvbb, Zvkt, Sha, Shgatpa, Shtvala, Shvsatpa, Shvstvala, Ss1p13, Ssccptr, Sscofpmf, Ssnpm, Ssstateen, Sstc, Supm, Svade, Svinval, Svpbmt
+src/arch/riscv/isa.cc:347: info: RISC-V vector extension enabled, VLEN = 256 bits, ELEN = 64 bits
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/dev/serial/terminal.cc:174: warn: Sockets disabled, not accepting terminal connections
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.1.1-dev
+gem5 compiled Nov 18 2026 17:06:12
+gem5 started Dec  3 2026 09:11:38
+gem5 executing on 890792cdf912, pid 3022
+command line: ~/AME_gem5-ztt-v0.6-dev/build/RISCV/gem5.opt -d ~/ztt-ame-test/results/p0-baseline/mfrintp.ew/mfrintp.ew.2/case.fQvgHl/m5out --debug-flags=Exec --debug-file=exec.log ~/AME_gem5-ztt-v0.6-dev/example/ame_config.py --cpu minor --mem-size 128MiB --cmd ~/ztt-ame-test/results/p0-baseline/mfrintp.ew/mfrintp.ew.2/case.fQvgHl/probe.elf
+
+info: Standard input is not a terminal, disabling listeners.
+N=4 UDS=32 owner=0 MS=1
+src/dev/isa_fake.cc:59: warn: Device system.membus.badaddr_responder accessed by read to address 0 size=8. Access message: warn
+ACTUAL amestatus 0x0
+ACTUAL m0 0x3f800000 0x80000000 0xbf800000 0xbf800000 0xc0000000 0x40000000 0xc1200000 0xc1300000 0xc1a00000 0x41a80000 0xc1b00000 0x41b80000 0xc1f00000 0x41f80000 0xc2000000 0x42080000
+PASS case
+gem5 exit: semi:ADP_Stopped_ApplicationExit at tick 222066000
